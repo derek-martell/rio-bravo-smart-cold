@@ -3,7 +3,7 @@
 
   // Competitive pack pricing (S/)
   const PACK_DATA = {
-    1: { name: "Split Individual (1 equipo)", total: 139, unit: 139, savingsText: "Precio todo incluido (vs. S/ 349 en retail)." },
+    1: { name: "Split Individual (1 equipo)", total: 139, unit: 139, savingsText: "Precio todo incluido (unidad interna y externa)." },
     2: { name: "Pack Dúo (2 equipos)", total: 239, unit: 119.5, savingsText: "Ahorras <strong>S/ 39</strong> frente a contratar 2 servicios por separado." },
     3: { name: "Pack Hogar / Oficina (3 equipos)", total: 329, unit: 109.67, savingsText: "Ahorras <strong>S/ 88</strong> frente a contratar 3 servicios por separado." },
     4: { name: "Pack 4 equipos", total: 420, unit: 105, savingsText: "Ahorras <strong>S/ 136</strong> frente a contratar 4 servicios por separado." },
