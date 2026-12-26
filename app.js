@@ -3,11 +3,11 @@
 
   // Competitive pack pricing (S/)
   const PACK_DATA = {
-    1: { name: "Split Individual (1 equipo)", total: 139, unit: 139, savingsText: "Precio todo incluido (unidad interna y externa)." },
-    2: { name: "Pack Dúo (2 equipos)", total: 239, unit: 119.5, savingsText: "Ahorras <strong>S/ 39</strong> frente a contratar 2 servicios por separado." },
-    3: { name: "Pack Hogar / Oficina (3 equipos)", total: 329, unit: 109.67, savingsText: "Ahorras <strong>S/ 88</strong> frente a contratar 3 servicios por separado." },
-    4: { name: "Pack 4 equipos", total: 420, unit: 105, savingsText: "Ahorras <strong>S/ 136</strong> frente a contratar 4 servicios por separado." },
-    5: { name: "Pack Corporativo (5+ equipos)", total: 500, unit: 100, savingsText: "Tarifa especial desde <strong>S/ 100 c/u</strong>. Escríbenos para cotizar el total exacto." }
+    1: { name: "1 Equipo Split", total: 219, unit: 219, savingsText: "Tarifa base · Todo incluido (unidad interna y externa)." },
+    2: { name: "Pack 2x Split", total: 399, unit: 199.5, savingsText: "Ahorras <strong>S/ 39</strong> frente a la tarifa 1x." },
+    3: { name: "Pack 3x Split", total: 549, unit: 183, savingsText: "Ahorras <strong>S/ 108</strong> frente a la tarifa 1x." },
+    4: { name: "Pack 4x Split", total: 699, unit: 174.75, savingsText: "Ahorras <strong>S/ 177</strong> frente a la tarifa 1x." },
+    5: { name: "Pack 5x Split", total: 829, unit: 165.8, savingsText: "Ahorras <strong>S/ 266</strong> frente a la tarifa 1x." }
   };
 
   // Mobile Menu Toggle

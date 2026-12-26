@@ -431,6 +431,11 @@ h1, h2, h3, h4 {
   gap: 18px 26px;
 }
 
+.hero__trust--2col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+}
+
 .hero__trust-item {
   display: flex;
   align-items: center;
@@ -665,6 +670,22 @@ h1, h2, h3, h4 {
   color: var(--brand-primary);
   flex-shrink: 0;
   margin-top: 2px;
+}
+
+.pricing-footnote {
+  max-width: 780px;
+  margin: -18px auto 36px;
+  padding: 14px 20px;
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--text-main);
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.pricing-footnote strong {
+  color: var(--brand-primary);
 }
 
 /* Additional Services Table */

@@ -33,14 +33,17 @@
 ## 3. Lista de precios competitivos vigente (S/)
 | Servicio / Pack | Precio | Notas |
 | :--- | :---: | :--- |
-| **Split Individual (1 equipo)** | **S/ 139** | Todo incluido: UI + UE, funda protectora, desinfección, drenaje y ficha antes/después. |
-| **Pack Dúo (2 equipos)** | **S/ 239** | S/ 119.50 c/u (ahorro de S/ 39). |
-| **Pack Hogar / Oficina (3 equipos)** | **S/ 329** | S/ 109.60 c/u (ahorro de S/ 88). |
-| **Pack 4 equipos** | **S/ 420** | S/ 105 c/u (en calculadora). |
-| **Pack Corporativo (5+ equipos)** | **Desde S/ 500** | Desde S/ 100 c/u (en calculadora). |
+| **1 Equipo Split** | **S/ 219** | Tarifa base todo incluido: UI + UE con hidrolavadora, desinfección, drenaje, prueba de frío y reporte antes/después. |
+| **Pack 2x Split** *(Más pedido)* | **S/ 399** | S/ 199.50 c/u (ahorro de S/ 39 vs. tarifa 1x). |
+| **Pack 3x Split** *(Mejor valor)* | **S/ 549** | S/ 183.00 c/u (ahorro de S/ 108 vs. tarifa 1x). |
+| **Pack 4x Split** | **S/ 699** | S/ 174.75 c/u (ahorro de S/ 177 vs. tarifa 1x). |
+| **Pack 5x Split** | **S/ 829** | S/ 165.80 c/u (ahorro de S/ 266 vs. tarifa 1x). |
+| **Cocina / Comercial** | **S/ 350** | Servicio intensivo (~3 h) para restaurantes y grasa pesada. |
 | **Diagnóstico + desatoro de drenaje** | **S/ 89** | Descontable si aprueba mantenimiento o reparación ese mismo día. |
 | **Recarga de gas refrigerante** | **Desde S/ 160** | Incluye verificación de fuga previa. |
 | **Instalación estándar Split (9k–12k BTU)** | **Desde S/ 320** | Incluye vacío, prueba y puesta en marcha (materiales aparte). |
+
+*(Nota comercial: si un cliente tiene 1 equipo y un vecino del mismo edificio también necesita mantenimiento, se coordinan ambos en la misma visita con tarifa de Pack 2x o 3x.)*
 
 ---
 
@@ -55,9 +58,9 @@
   - **Web / Retail / Plataformas:** *Sodimac Perú*, *SOLU.pe*, *TermaCold Perú*, *Servitec Profesional*, *Priser Perú*, *Clima Norte Soluciones*, *Karluc Service*, *Técnico Hogar Lima*.
 - **4 vacíos de diferenciación de RÍO BRAVO SMART COLD:**
   1. Ficha técnica **"Antes y Después"** por WhatsApp (fotos + °C + amperaje + verificación de gas).
-  2. Precio cerrado **"Todo Incluido"** + **packs 2x/3x públicos**.
+  2. Precio cerrado **"Todo Incluido"** + **packs 2x a 5x públicos**.
   3. Protocolo **"Cero Rastro + Técnico Identificado"** (foto y nombre antes de llegar).
-  4. **Garantía escrita de 60 días** contra goteo o mal olor + recordatorio preventivo por WhatsApp.
+  4. **Garantía escrita de 30 días calendario** contra goteo, mal olor o cualquier inconveniente derivado de la limpieza + recordatorio preventivo por WhatsApp.
 
 ---
 
