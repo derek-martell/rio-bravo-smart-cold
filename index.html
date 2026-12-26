@@ -1,940 +1,766 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-PE" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RÍO BRAVO SMART COLD | Mantenimiento de Aire Acondicionado en Lima</title>
-  <meta name="description" content="Mantenimiento preventivo integral de aire acondicionado Split en Lima con tarifa cerrada desde S/ 219 (o desde S/ 165.80 por equipo en pack), Protocolo Cero Rastro y garantía escrita de 30 días." />
-  <meta property="og:title" content="RÍO BRAVO SMART COLD — Aire Acondicionado en Lima" />
-  <meta property="og:description" content="Mantenimiento preventivo integral de aire acondicionado Split en Lima desde S/ 219 todo incluido, con Protocolo Cero Rastro y garantía escrita de 30 días." />
-  <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#0b2545" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b2545'/%3E%3Cpath d='M16 6v20M6 16h20M22 10l-6 6-6-6M10 22l6-6 6 6' stroke='%23ffffff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
-
+  <title>Río Bravo Smart Cold — Mantenimiento de Aire Acondicionado Split en Lima</title>
+  <meta name="description" content="Mantenimiento profundo de aire acondicionado Split en Lima Metropolitana. Protocolo Cero Rastro con bolsa protectora, precio cerrado desde S/ 219, garantía de 30 días y pagas al terminar." />
+  <link rel="icon" type="image/jpeg" href="assets/logo-riobravo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0b2545',
+              dark: '#071830',
+              light: '#133b6b'
+            },
+            ice: {
+              DEFAULT: '#0ea5e9',
+              light: '#7dd3fc',
+              soft: '#f4f7fa'
+            },
+            whatsapp: {
+              DEFAULT: '#1ca350',
+              hover: '#15803d'
+            }
+          },
+          fontFamily: {
+            display: ['Montserrat', 'Inter', 'sans-serif'],
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; color: #0f172a; }
+    h1, h2, h3, h4, .font-display { font-family: 'Montserrat', 'Inter', sans-serif; }
+    .ba-container { position: relative; overflow: hidden; user-select: none; touch-action: pan-y; }
+    .ba-after-wrap { position: absolute; inset: 0; overflow: hidden; }
+    .ba-divider { position: absolute; top: 0; bottom: 0; width: 3px; background: #ffffff; box-shadow: 0 0 12px rgba(0,0,0,0.45); pointer-events: none; }
+    .ba-handle { position: absolute; top: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 9999px; background: #0b2545; border: 3px solid #ffffff; color: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 16px rgba(0,0,0,0.35); pointer-events: none; }
+    .ba-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 20; margin: 0; }
+    .faq-body { transition: max-height 0.25s ease, opacity 0.25s ease; }
+  </style>
 </head>
-<body>
+<body class="bg-white antialiased selection:bg-ice/20 selection:text-navy">
 
-  <!-- Header -->
-  <header class="site-header" id="top">
-    <div class="container nav">
-      <a href="#top" class="brand" aria-label="RÍO BRAVO SMART COLD Inicio">
-        <span class="brand__mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="12" y1="2" x2="12" y2="22" />
-            <line x1="2" y1="12" x2="22" y2="12" />
-            <path d="m20 16-4-4 4-4" />
-            <path d="m4 8 4 4-4 4" />
-            <path d="m16 4-4 4-4-4" />
-            <path d="m8 20 4-4 4 4" />
-          </svg>
-        </span>
-        <span class="brand__text">
-          <span class="brand__name">RÍO BRAVO</span>
-          <span class="brand__sub">Smart Cold</span>
-        </span>
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3 shrink-0">
+        <img src="assets/logo-riobravo.jpg" alt="Logo Río Bravo Smart Cold" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl object-cover border border-slate-200 shadow-sm" />
+        <div class="leading-tight">
+          <div class="font-display font-extrabold text-navy text-sm sm:text-base tracking-tight">RÍO BRAVO</div>
+          <div class="font-display font-semibold text-ice text-[10px] sm:text-[11px] tracking-[0.18em] uppercase">SMART COLD</div>
+        </div>
       </a>
 
-      <nav class="nav__links" aria-label="Navegación principal">
-        <a href="#precios" class="nav__link">Precios</a>
-        <a href="#calculadora" class="nav__link">Packs</a>
-        <a href="#proceso" class="nav__link">Cómo trabajamos</a>
-        <a href="#preguntas" class="nav__link">Preguntas</a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#protocolo" class="hover:text-navy transition">Protocolo</a>
+        <a href="#antes-despues" class="hover:text-navy transition">Antes y Después</a>
+        <a href="#tarifas" class="hover:text-navy transition">Tarifas</a>
+        <a href="#cotizador" class="hover:text-navy transition">Cotizador</a>
+        <a href="#faq" class="hover:text-navy transition">Preguntas</a>
       </nav>
 
-      <div class="nav__actions">
-        <a
-          href="https://wa.me/51939256872?text=Hola%20R%C3%ADo%20Bravo%20Smart%20Cold%2C%20quiero%20agendar%20mantenimiento%20para%20mi%20aire%20acondicionado%20Split%20en%20%5Bmi%20distrito%5D."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn--wa btn--sm"
-          id="nav-wa-btn"
-        >
-          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .12 5.36.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.49-8.42ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.87 9.87 0 0 1-1.51-5.25C2.2 6.49 6.62 2.08 12.07 2.08c2.63 0 5.1 1.03 6.96 2.89a9.78 9.78 0 0 1 2.88 6.97c0 5.45-4.42 9.86-9.84 9.86Zm5.41-7.39c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
-          </svg>
-          WhatsApp
+      <div class="flex items-center gap-2">
+        <a href="https://wa.me/51939256872?text=Hola%20R%C3%ADo%20Bravo%20Smart%20Cold%2C%20quiero%20agendar%20mantenimiento%20de%20aire%20acondicionado%20Split." target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-whatsapp hover:bg-whatsapp-hover text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm transition">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.96.56 3.79 1.54 5.33L2 22l4.82-1.5A10 10 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.84 14.12c-.25.7-1.45 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.73-.64-3.04-1.31-5.02-4.38-5.17-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.32-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.08.13.08.73-.17 1.43Z"/></svg>
+          <span>WhatsApp</span>
         </a>
-
-        <button class="nav__toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6" />
-            <line x1="3" y1="12" x2="21" y2="12" />
-            <line x1="3" y1="18" x2="21" y2="18" />
-          </svg>
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"
+                class="md:hidden p-2 rounded-lg border border-slate-200 text-navy hover:bg-slate-50">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </div>
+
+    <!-- Mobile nav dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#protocolo" class="block py-2 hover:text-navy mobile-nav-link">Protocolo Cero Rastro</a>
+      <a href="#antes-despues" class="block py-2 hover:text-navy mobile-nav-link">Antes y Después Real</a>
+      <a href="#tarifas" class="block py-2 hover:text-navy mobile-nav-link">Tarifas Oficiales</a>
+      <a href="#cotizador" class="block py-2 hover:text-navy mobile-nav-link">Cotizador de Packs</a>
+      <a href="#faq" class="block py-2 hover:text-navy mobile-nav-link">Preguntas Frecuentes</a>
+    </div>
   </header>
 
-  <!-- Mobile Menu -->
-  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-    <a href="#precios">Precios y paquetes</a>
-    <a href="#calculadora">Calculadora de packs</a>
-    <a href="#proceso">Cómo trabajamos</a>
-    <a href="#preguntas">Preguntas frecuentes</a>
-    <a
-      href="https://wa.me/51939256872?text=Hola%20R%C3%ADo%20Bravo%20Smart%20Cold%2C%20quiero%20agendar%20mantenimiento%20para%20mi%20aire%20acondicionado%20Split%20en%20%5Bmi%20distrito%5D."
-      target="_blank"
-      rel="noopener noreferrer"
-      class="btn btn--wa btn--block"
-    >
-      Agendar por WhatsApp
-    </a>
-  </div>
-
-  <main>
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <p class="hero__location">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-              <circle cx="12" cy="10" r="3"/>
-            </svg>
-            Servicio a domicilio en Lima Metropolitana
-          </p>
-
-          <h1 class="hero__title">Tu aire enfriando al máximo, sin ensuciar tu casa ni cobros sorpresa</h1>
-
-          <p class="hero__lead">
-            Mantenimiento preventivo integral de aire acondicionado Split en Lima con <strong>tarifa cerrada desde S/ 219</strong> (o desde <strong>S/ 165.80 por equipo</strong> en pack), <strong>Protocolo Cero Rastro</strong> y <strong>garantía escrita de 30 días</strong>.
-          </p>
-
-          <div class="hero__price-strip">
-            <span class="hero__price-main">S/ 219</span>
-            <span class="hero__price-label">tarifa cerrada (1x Split)</span>
-            <span class="hero__price-pack">En pack: desde S/ 165.80 c/u</span>
-          </div>
-
-          <div class="hero__ctas">
-            <a
-              href="https://wa.me/51939256872?text=Hola%20R%C3%ADo%20Bravo%20Smart%20Cold%2C%20quiero%20agendar%20mantenimiento%20para%20mi%20aire%20acondicionado%20Split%20en%20%5Bmi%20distrito%5D."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--wa"
-              id="hero-wa-btn"
-            >
-              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .12 5.36.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.49-8.42ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.87 9.87 0 0 1-1.51-5.25C2.2 6.49 6.62 2.08 12.07 2.08c2.63 0 5.1 1.03 6.96 2.89a9.78 9.78 0 0 1 2.88 6.97c0 5.45-4.42 9.86-9.84 9.86Zm5.41-7.39c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
-              </svg>
-              Agendar por WhatsApp
-            </a>
-            <a href="#precios" class="btn btn--outline" id="hero-prices-btn">
-              Ver precios y packs
-            </a>
-          </div>
-
-          <div class="hero__trust hero__trust--2col">
-            <span class="hero__trust-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-              Tarifa cerrada sin sorpresas
-            </span>
-            <span class="hero__trust-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-              Pagas recién al terminar (Yape / Plin / Transferencia)
-            </span>
-            <span class="hero__trust-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-              Garantía escrita de 30 días
-            </span>
-            <span class="hero__trust-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-              Reporte con fotos antes y después
-            </span>
-          </div>
+  <!-- Hero Section -->
+  <section id="inicio" class="bg-navy-dark text-white relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 text-xs font-display font-bold tracking-[0.16em] uppercase text-ice-light">
+          <span class="w-6 h-0.5 bg-ice"></span>
+          Mantenimiento Split · Lima Metropolitana
         </div>
 
-        <div class="hero__media">
-          <div class="hero__photo-frame">
-            <img
-              src="assets/hero-tecnico.jpg"
-              alt="Técnico de RÍO BRAVO SMART COLD realizando mantenimiento limpio con funda protectora en un departamento en Lima"
-              width="1200"
-              height="900"
-            />
+        <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-[1.12] tracking-tight">
+          Tu aire enfriando al máximo, <span class="text-ice-light">sin ensuciar tu casa</span> ni cobros sorpresa.
+        </h1>
+
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl">
+          Lavado profundo a presión de unidad interior y exterior con bolsa protectora. Precio cerrado desde el inicio, garantía escrita de <strong class="text-white">30 días</strong> y solo pagas al terminar.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <a href="#cotizador"
+             class="inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-hover text-white font-display font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl shadow-lg shadow-whatsapp/20 transition">
+            Cotizar mi equipo ahora
+          </a>
+          <a href="#tarifas"
+             class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white border border-white/20 font-display font-semibold text-sm sm:text-base px-6 py-3.5 rounded-xl transition">
+            Ver tarifas (desde S/ 219)
+          </a>
+        </div>
+
+        <!-- Trust strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-white/10 text-xs sm:text-sm">
+          <div class="bg-white/5 rounded-xl p-3 border border-white/10">
+            <div class="font-display font-bold text-ice-light">S/ 219</div>
+            <div class="text-slate-300 text-xs mt-0.5">Precio cerrado 1x</div>
           </div>
-          <div class="hero__floating-note">
+          <div class="bg-white/5 rounded-xl p-3 border border-white/10">
+            <div class="font-display font-bold text-ice-light">Cero Rastro</div>
+            <div class="text-slate-300 text-xs mt-0.5">Bolsa protectora</div>
+          </div>
+          <div class="bg-white/5 rounded-xl p-3 border border-white/10">
+            <div class="font-display font-bold text-ice-light">30 días</div>
+            <div class="text-slate-300 text-xs mt-0.5">Garantía escrita</div>
+          </div>
+          <div class="bg-white/5 rounded-xl p-3 border border-white/10">
+            <div class="font-display font-bold text-ice-light">Al terminar</div>
+            <div class="text-slate-300 text-xs mt-0.5">Yape / Plin / Transf.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Documentary Hero Real Photo -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/15">
+          <img src="assets/hero-cero-rastro.jpg" alt="Técnico de Río Bravo Smart Cold realizando lavado a presión con bolsa protectora" class="w-full h-auto object-cover max-h-[520px]" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-dark/95 via-navy-dark/70 to-transparent p-5">
+            <div class="border-l-4 border-ice pl-3.5">
+              <div class="font-display font-bold text-white text-sm sm:text-base">Protocolo Cero Rastro</div>
+              <div class="text-slate-200 text-xs mt-0.5">Foto real de nuestro servicio en Lima · Sin salpicaduras en paredes ni muebles.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Protocolo & Anti-Scam Transparency Section -->
+  <section id="protocolo" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
+      <div class="max-w-2xl">
+        <div class="text-xs font-display font-bold tracking-[0.16em] uppercase text-ice">Cómo trabajamos</div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-2">
+          Mantenimiento técnico real, sin cuentos de "recarga de gas"
+        </h2>
+        <p class="text-slate-600 mt-3 text-base">
+          Nos enfocamos 100% en mantenimiento preventivo y profundo de equipos Split. Cada visita incluye unidad interior, unidad exterior y prueba real de enfriamiento.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 items-stretch">
+        <!-- Card 1: Transparencia Técnica -->
+        <div class="rounded-2xl overflow-hidden border border-slate-200 bg-ice-soft flex flex-col">
+          <div class="relative">
+            <img src="assets/revision-interna.jpg" alt="Inspección técnica real de serpentín evaporador Split" class="w-full h-60 sm:h-64 object-cover" />
+            <div class="absolute top-3 left-3 bg-navy-dark/85 text-white text-[11px] font-display font-bold tracking-wider uppercase px-3 py-1 rounded-md">
+              Transparencia técnica
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
             <div>
-              <strong>Protocolo Cero Rastro</strong>
-              <span>Funda colectora impermeable + foto del técnico antes de llegar</span>
+              <h3 class="font-display font-bold text-lg sm:text-xl text-navy">Nunca te venderemos una "recarga de gas" que no necesitas</h3>
+              <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                En la mayoría de casos, un aire que enfría poco o gotea solo tiene el evaporador, la turbina y los filtros tapados de polvo y moho. El gas refrigerante es un circuito cerrado: solo falta si existe una fuga real.
+              </p>
             </div>
-            <span class="hero__note-badge">Verano 2027</span>
+            <ul class="space-y-2 text-sm text-slate-700">
+              <li class="flex items-start gap-2"><span class="text-ice font-bold">✓</span> Desarmado de carcasa y limpieza profunda de turbina y drenaje</li>
+              <li class="flex items-start gap-2"><span class="text-ice font-bold">✓</span> Desinfección bactericida que elimina malos olores y alérgenos</li>
+              <li class="flex items-start gap-2"><span class="text-ice font-bold">✓</span> Envío de fotos reales del antes y después por WhatsApp</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 2: Interior + Exterior -->
+        <div class="rounded-2xl overflow-hidden border border-slate-200 bg-ice-soft flex flex-col">
+          <div class="relative">
+            <img src="assets/lavado-exterior.jpg" alt="Lavado a presión de unidad condensadora exterior Split" class="w-full h-60 sm:h-64 object-cover" />
+            <div class="absolute top-3 left-3 bg-navy-dark/85 text-white text-[11px] font-display font-bold tracking-wider uppercase px-3 py-1 rounded-md">
+              Interior + Exterior incluido
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-display font-bold text-lg sm:text-xl text-navy">Lavado completo con hidrolavadora de ambas unidades</h3>
+              <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                Limpiar solo los filtros de adentro no baja tu recibo de luz. Lavamos a presión tanto el evaporador interior (con bolsa protectora) como la unidad condensadora exterior para devolver el rendimiento de fábrica.
+              </p>
+            </div>
+            <ul class="space-y-2 text-sm text-slate-700">
+              <li class="flex items-start gap-2"><span class="text-ice font-bold">✓</span> Reduce el esfuerzo del compresor y el consumo eléctrico</li>
+              <li class="flex items-start gap-2"><span class="text-ice font-bold">✓</span> Previene goteos internos por bandejas obstruidas</li>
+              <li class="flex items-start gap-2"><span class="text-ice font-bold">✓</span> Garantía escrita de 30 días sobre el mantenimiento realizado</li>
+            </ul>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Trust Bar -->
-    <section class="trust-bar" aria-label="Garantías del servicio">
-      <div class="container trust-bar__grid">
-        <div class="trust-item">
-          <span class="trust-item__icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
-              <path d="m9 12 2 2 4-4"/>
-            </svg>
-          </span>
-          <div>
-            <h3>Técnico identificado</h3>
-            <p>Te enviamos nombre y foto por WhatsApp antes de la visita.</p>
-          </div>
-        </div>
-
-        <div class="trust-item">
-          <span class="trust-item__icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-              <polyline points="14 2 14 8 20 8"/>
-              <line x1="8" y1="13" x2="16" y2="13"/>
-              <line x1="8" y1="17" x2="16" y2="17"/>
-            </svg>
-          </span>
-          <div>
-            <h3>Ficha antes y después</h3>
-            <p>Fotos reales, °C de salida, amperaje y presión verificada.</p>
-          </div>
-        </div>
-
-        <div class="trust-item">
-          <span class="trust-item__icon" aria-hidden="true" style="font-family: var(--font-display); font-weight: 800; font-size: 1rem; letter-spacing: -0.02em;">
-            S/
-          </span>
-          <div>
-            <h3>Precio cerrado real</h3>
-            <p>Incluye unidad interna y externa. Sin extras al terminar.</p>
-          </div>
-        </div>
-
-        <div class="trust-item">
-          <span class="trust-item__icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"/>
-              <polyline points="12 6 12 12 16 14"/>
-            </svg>
-          </span>
-          <div>
-            <h3>Atención ágil</h3>
-            <p>45 a 90 min por equipo. Pagas al terminar (Yape, Plin o efectivo).</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pricing Section -->
-    <section class="section" id="precios">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow">Precios transparentes</span>
-          <h2 class="section-title">Tarifas cerradas para tu aire acondicionado</h2>
-          <p class="section-subtitle">
-            Sin cobros escondidos ni recargas de gas innecesarias. Todas nuestras tarifas incluyen lavado profundo con hidrolavadora de unidad interior y exterior, desinfección, destape de drenaje, prueba de enfriamiento y <strong>30 días de garantía</strong>.
+  <!-- Interactive Real Before & After Section -->
+  <section id="antes-despues" class="py-16 sm:py-20 bg-navy-dark text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <div class="text-xs font-display font-bold tracking-[0.16em] uppercase text-ice-light">Evidencia documental real</div>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl mt-2">
+            Desliza y mira cómo queda tu aire por dentro
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base mt-2">
+            Fotos 100% reales tomadas en servicios de Lima Metropolitana. Arrastra la barra para comparar.
           </p>
         </div>
 
-        <div class="pricing-grid">
-          <!-- Card 1 -->
-          <article class="price-card reveal">
-            <h3 class="price-card__name">1 Equipo Split</h3>
-            <p class="price-card__desc">Ideal para dormitorio o sala</p>
-            <div class="price-card__amount">
-              <span class="price-card__currency">S/</span>
-              <span class="price-card__value">219</span>
-              <span class="price-card__unit">tarifa base</span>
-            </div>
-            <p class="price-card__savings">S/ 219.00 por equipo · Todo incluido</p>
-            <ul class="price-card__list">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Lavado profundo UI + UE con hidrolavadora
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Desinfección, destape de drenaje y prueba de frío
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Reporte con fotos antes y después por WhatsApp
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Garantía escrita de 30 días
-              </li>
-            </ul>
-            <a
-              href="https://wa.me/51939256872?text=Hola%2C%20quiero%20reservar%20el%20Mantenimiento%201x%20Split%20(S%2F%20219).%20Mi%20distrito%20es%3A"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--outline btn--block"
-              id="plan-1-btn"
-            >
-              Reservar 1x Split
-            </a>
-          </article>
+        <!-- Tabs -->
+        <div class="inline-flex bg-white/10 p-1 rounded-xl border border-white/15 self-start">
+          <button id="tab-filtros" type="button" class="ba-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-bold bg-ice text-navy-dark transition">
+            Filtros Split
+          </button>
+          <button id="tab-bandeja" type="button" class="ba-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-bold text-slate-200 hover:text-white transition">
+            Bandeja de Drenaje
+          </button>
+        </div>
+      </div>
 
-          <!-- Card 2 (Featured) -->
-          <article class="price-card price-card--featured reveal">
-            <span class="price-card__tag">Más pedido</span>
-            <h3 class="price-card__name">Pack 2x Split</h3>
-            <p class="price-card__desc">Ideal para departamentos o casa</p>
-            <div class="price-card__amount">
-              <span class="price-card__currency">S/</span>
-              <span class="price-card__value">399</span>
-              <span class="price-card__unit">(S/ 199.50 c/u)</span>
-            </div>
-            <p class="price-card__savings">Ahorras S/ 39 vs. tarifa 1x</p>
-            <ul class="price-card__list">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Todo lo del plan 1x para ambos equipos
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Protocolo Cero Rastro en cada ambiente
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Reporte con fotos antes y después por equipo
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Garantía escrita de 30 días
-              </li>
-            </ul>
-            <a
-              href="https://wa.me/51939256872?text=Hola%2C%20quiero%20reservar%20el%20Pack%202x%20Split%20(S%2F%20399).%20Mi%20distrito%20es%3A"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--wa btn--block"
-              id="plan-2-btn"
-            >
-              Reservar Pack 2x
-            </a>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="price-card reveal">
-            <span class="price-card__tag">Mejor valor</span>
-            <h3 class="price-card__name">Pack 3x Split</h3>
-            <p class="price-card__desc">Ideal para casa completa u oficina</p>
-            <div class="price-card__amount">
-              <span class="price-card__currency">S/</span>
-              <span class="price-card__value">549</span>
-              <span class="price-card__unit">(S/ 183.00 c/u)</span>
-            </div>
-            <p class="price-card__savings">Ahorras S/ 108 vs. tarifa 1x</p>
-            <ul class="price-card__list">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Lavado profundo UI + UE en las 3 unidades
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Prioridad de agenda y horario coordinado
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Prueba de enfriamiento y verificación eléctrica
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Garantía escrita de 30 días
-              </li>
-            </ul>
-            <a
-              href="https://wa.me/51939256872?text=Hola%2C%20quiero%20reservar%20el%20Pack%203x%20Split%20(S%2F%20549).%20Mi%20distrito%20es%3A"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--outline btn--block"
-              id="plan-3-btn"
-            >
-              Reservar Pack 3x
-            </a>
-          </article>
-
-          <!-- Card 4 -->
-          <article class="price-card reveal">
-            <h3 class="price-card__name">Pack 4x Split</h3>
-            <p class="price-card__desc">Ideal para casas amplias u oficinas</p>
-            <div class="price-card__amount">
-              <span class="price-card__currency">S/</span>
-              <span class="price-card__value">699</span>
-              <span class="price-card__unit">(S/ 174.75 c/u)</span>
-            </div>
-            <p class="price-card__savings">Ahorras S/ 177 vs. tarifa 1x</p>
-            <ul class="price-card__list">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Mantenimiento integral en los 4 equipos
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Desinfección y destape de drenaje completo
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Reporte fotográfico por cada unidad
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Garantía escrita de 30 días
-              </li>
-            </ul>
-            <a
-              href="https://wa.me/51939256872?text=Hola%2C%20quiero%20reservar%20el%20Pack%20de%204%20equipos%20Split.%20Mi%20distrito%20es%3A"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--outline btn--block"
-              id="plan-4-btn"
-            >
-              Reservar Pack 4x
-            </a>
-          </article>
-
-          <!-- Card 5 -->
-          <article class="price-card reveal">
-            <h3 class="price-card__name">Pack 5x Split</h3>
-            <p class="price-card__desc">Ideal para oficinas o edificios</p>
-            <div class="price-card__amount">
-              <span class="price-card__currency">S/</span>
-              <span class="price-card__value">829</span>
-              <span class="price-card__unit">(S/ 165.80 c/u)</span>
-            </div>
-            <p class="price-card__savings">Ahorras S/ 266 vs. tarifa 1x</p>
-            <ul class="price-card__list">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Nuestra tarifa unitaria más baja por equipo
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Lavado profundo UI + UE en las 5 unidades
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Reporte técnico consolidado por WhatsApp
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Garantía escrita de 30 días
-              </li>
-            </ul>
-            <a
-              href="https://wa.me/51939256872?text=Hola%2C%20quiero%20reservar%20el%20Pack%20de%205%20equipos%20Split.%20Mi%20distrito%20es%3A"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--outline btn--block"
-              id="plan-5-btn"
-            >
-              Reservar Pack 5x
-            </a>
-          </article>
-
-          <!-- Card 6 -->
-          <article class="price-card reveal">
-            <h3 class="price-card__name">Cocina / Comercial</h3>
-            <p class="price-card__desc">Restaurantes y grasa pesada</p>
-            <div class="price-card__amount">
-              <span class="price-card__currency">S/</span>
-              <span class="price-card__value">350</span>
-              <span class="price-card__unit">por equipo</span>
-            </div>
-            <p class="price-card__savings">Servicio intensivo (~3 horas)</p>
-            <ul class="price-card__list">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Desengrase profundo de serpentín y turbina
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Limpieza intensiva de bandeja y drenaje
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Prueba de enfriamiento y reporte fotográfico
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Garantía escrita de 30 días
-              </li>
-            </ul>
-            <a
-              href="https://wa.me/51939256872?text=Hola%2C%20necesito%20el%20Mantenimiento%20Comercial%20%2F%20Cocina%20(S%2F%20350).%20Mi%20distrito%20es%3A"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--outline btn--block"
-              id="plan-comercial-btn"
-            >
-              Reservar Comercial
-            </a>
-          </article>
+      <!-- Slider Widget -->
+      <div class="ba-container rounded-2xl border border-white/15 shadow-2xl aspect-[4/3] max-w-4xl mx-auto bg-slate-900">
+        <!-- Base (ANTES - left side visible when slider moves right, wait: let's put DESPUÉS as full base and clip ANTES on the left so dragging left reveals DESPUÉS!) -->
+        <img id="ba-img-after" src="assets/filtro-despues.jpg" alt="Después del mantenimiento profundo" class="w-full h-full object-cover block" />
+        <div id="ba-before-wrap" class="ba-after-wrap" style="clip-path: inset(0 50% 0 0);">
+          <img id="ba-img-before" src="assets/filtro-antes.jpg" alt="Antes del mantenimiento profundo" class="w-full h-full object-cover block" />
         </div>
 
-        <p class="pricing-footnote reveal">
-          ¿Tienes 1 equipo y un vecino del mismo edificio también necesita mantenimiento? Coordinamos ambos en la misma visita y les aplicamos tarifa de <strong>Pack 2x o 3x</strong>.
+        <!-- Minimal documentary corner labels -->
+        <div class="absolute top-4 left-4 z-10 pointer-events-none">
+          <div class="font-display font-bold text-xs sm:text-sm tracking-[0.16em] uppercase text-white drop-shadow">ANTES</div>
+          <div class="w-8 h-0.5 bg-white/80 mt-1"></div>
+        </div>
+        <div class="absolute top-4 right-4 z-10 pointer-events-none text-right">
+          <div class="font-display font-bold text-xs sm:text-sm tracking-[0.16em] uppercase text-white drop-shadow">DESPUÉS</div>
+          <div class="w-10 h-0.5 bg-ice ml-auto mt-1"></div>
+        </div>
+
+        <!-- Divider & Handle -->
+        <div id="ba-divider" class="ba-divider" style="left: 50%;">
+          <div class="ba-handle">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-3 3 3 3M16 9l3 3-3 3"/></svg>
+          </div>
+        </div>
+
+        <input id="ba-slider" type="range" min="5" max="95" value="50" aria-label="Comparar antes y después" class="ba-range" />
+      </div>
+
+      <p id="ba-caption" class="text-center text-xs sm:text-sm text-slate-300">
+        <strong class="text-white">Filtros Split:</strong> polvo acumulado tras meses de uso vs. filtro lavado y desinfectado listo para enfriar mejor y evitar alergias.
+      </p>
+    </div>
+  </section>
+
+  <!-- Official Pricing (Option B) -->
+  <section id="tarifas" class="py-16 sm:py-20 bg-ice-soft">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+      <div class="text-center max-w-2xl mx-auto">
+        <div class="text-xs font-display font-bold tracking-[0.16em] uppercase text-ice">Tarifario oficial cerrado</div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-2">
+          Precios claros en soles, sin letras chicas
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2">
+          Todos los servicios incluyen lavado interior con bolsa protectora, lavado exterior, desinfección, prueba de frío y garantía de 30 días.
         </p>
-
-        <!-- Additional Services -->
-        <div class="extra-services reveal">
-          <div class="extra-services__header">
-            <h3>Otros servicios técnicos</h3>
-            <p>Cotizamos antes de empezar cualquier trabajo adicional.</p>
-          </div>
-          <div class="service-rows">
-            <div class="service-row">
-              <div>
-                <h4>Diagnóstico + desatoro de drenaje</h4>
-                <p>Si tu equipo gotea agua o no enfría bien. Se descuenta si apruebas mantenimiento o reparación ese día.</p>
-              </div>
-              <div class="service-row__footer">
-                <span class="service-row__price">S/ 89</span>
-                <a
-                  href="https://wa.me/51939256872?text=Hola%20necesito%20Diagn%C3%B3stico%20%2B%20desatoro%20de%20drenaje%20(S%2F%2089)."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="service-row__link"
-                >
-                  Consultar →
-                </a>
-              </div>
-            </div>
-
-            <div class="service-row">
-              <div>
-                <h4>Recarga de gas refrigerante</h4>
-                <p>Incluye búsqueda y verificación de fuga previa. No recargamos sobre una fuga abierta.</p>
-              </div>
-              <div class="service-row__footer">
-                <span class="service-row__price">Desde S/ 160</span>
-                <a
-                  href="https://wa.me/51939256872?text=Hola%20quiero%20cotizar%20revisi%C3%B3n%20de%20fuga%20y%20recarga%20de%20gas%20(desde%20S%2F%20160)."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="service-row__link"
-                >
-                  Consultar →
-                </a>
-              </div>
-            </div>
-
-            <div class="service-row">
-              <div>
-                <h4>Instalación estándar Split</h4>
-                <p>Equipos 9,000 a 12,000 BTU (incluye vacío, prueba y puesta en marcha). Materiales adicionales se cotizan aparte.</p>
-              </div>
-              <div class="service-row__footer">
-                <span class="service-row__price">Desde S/ 320</span>
-                <a
-                  href="https://wa.me/51939256872?text=Hola%20quiero%20cotizar%20instalaci%C3%B3n%20est%C3%A1ndar%20de%20aire%20acondicionado%20Split%20(desde%20S%2F%20320)."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="service-row__link"
-                >
-                  Consultar →
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
-    </section>
 
-    <!-- Interactive Calculator -->
-    <section class="section section--soft" id="calculadora">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow">Calculadora rápida</span>
-          <h2 class="section-title">Calcula tu pack en 5 segundos</h2>
-          <p class="section-subtitle">
-            Elige cuántos equipos Split tienes y tu distrito para generar tu cotización lista por WhatsApp.
-          </p>
-        </div>
-
-        <div class="calculator reveal">
+      <!-- Main 3 Cards -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- 1x -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
           <div>
-            <div class="calc-step">
-              <span class="calc-label">1. ¿Cuántos equipos Split necesitan mantenimiento?</span>
-              <div class="qty-selector" role="group" aria-label="Cantidad de equipos">
-                <button type="button" class="qty-btn" data-qty="1">1</button>
-                <button type="button" class="qty-btn is-active" data-qty="2">2</button>
-                <button type="button" class="qty-btn" data-qty="3">3</button>
-                <button type="button" class="qty-btn" data-qty="4">4</button>
-                <button type="button" class="qty-btn" data-qty="5">5+</button>
-              </div>
+            <div class="text-xs font-display font-bold uppercase tracking-wider text-slate-500">Individual</div>
+            <h3 class="font-display font-bold text-xl text-navy mt-1">1 Equipo Split</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="font-display font-extrabold text-4xl text-navy">S/ 219</span>
             </div>
-
-            <div class="calc-row-2">
-              <div class="calc-step">
-                <label for="calc-district" class="calc-label">2. Distrito de Lima</label>
-                <select id="calc-district" class="calc-district">
-                  <option value="Miraflores">Miraflores</option>
-                  <option value="San Isidro">San Isidro</option>
-                  <option value="Surco">Santiago de Surco</option>
-                  <option value="San Borja">San Borja</option>
-                  <option value="La Molina">La Molina</option>
-                  <option value="Surquillo">Surquillo</option>
-                  <option value="Jesús María">Jesús María</option>
-                  <option value="Magdalena">Magdalena del Mar</option>
-                  <option value="Pueblo Libre">Pueblo Libre</option>
-                  <option value="San Miguel">San Miguel</option>
-                  <option value="Lince">Lince</option>
-                  <option value="Barranco">Barranco</option>
-                  <option value="Chorrillos">Chorrillos</option>
-                  <option value="Los Olivos">Los Olivos</option>
-                  <option value="Otro distrito de Lima">Otro distrito de Lima</option>
-                </select>
-              </div>
-
-              <div class="calc-step">
-                <label for="calc-date" class="calc-label">3. Fecha deseada</label>
-                <input type="date" id="calc-date" class="calc-district" />
-              </div>
-            </div>
-
-            <div class="calc-step">
-              <span class="calc-label">4. Horarios disponibles</span>
-              <div class="slot-grid" id="calc-slots" role="group" aria-label="Horarios disponibles"></div>
-              <p class="calc-hint" id="calc-slot-hint">Mostramos solo los bloques disponibles para la fecha elegida.</p>
-            </div>
-          </div>
-
-          <div class="calc-summary">
-            <p class="calc-summary__eyebrow" id="calc-pack-name">Pack 2x Split</p>
-            <p class="calc-summary__total" id="calc-total">S/ 399</p>
-            <p class="calc-summary__per-unit" id="calc-unit-detail">S/ 199.50 por equipo · Todo incluido</p>
-            <div class="calc-summary__compare" id="calc-savings">
-              Ahorras <strong>S/ 39</strong> frente a la tarifa 1x.
-            </div>
-            <div class="calc-summary__schedule" id="calc-schedule">
-              Cita elegida: <strong id="calc-schedule-text">Cargando...</strong>
-            </div>
-            <a
-              id="calc-wa-btn"
-              href="https://wa.me/51939256872?text=Hola%2C%20quiero%20reservar%20el%20Pack%202x%20Split%20(S%2F%20399).%20Mi%20distrito%20es%3A"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--wa btn--block"
-            >
-              Confirmar cita por WhatsApp
-            </a>
-            <p class="calc-summary__note">*Disponibilidad referencial. Confirmamos tu cupo exacto al recibir tu mensaje.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Before / After & Anti-Scam Section -->
-    <section class="section" id="diferenciales">
-      <div class="container">
-        <div class="split-showcase reveal">
-          <div class="showcase-img-wrap">
-            <img
-              src="assets/antes-despues.jpg"
-              alt="Comparación real de serpentín de aire acondicionado sucio antes del mantenimiento y limpio después del lavado"
-              width="1280"
-              height="720"
-            />
-            <div class="showcase-labels">
-              <span>Antes: menos frío y más luz</span>
-              <span>Después: flujo limpio y sano</span>
-            </div>
-          </div>
-
-          <div class="showcase-copy">
-            <span class="section-eyebrow">Por qué hacerlo antes del calor fuerte</span>
-            <h3>La suciedad oculta baja el frío y dispara tu recibo de luz</h3>
-            <p>
-              Un equipo con filtros y serpentín obstruidos puede perder más del 15% de eficiencia en pleno verano. Con nuestra limpieza profunda recuperas potencia de enfriamiento y evitas malos olores y alergias.
-            </p>
-            <ul class="check-list">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Funda colectora impermeable: tu pared, muebles y piso quedan secos.
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Limpieza antibacterial que elimina moho, polvo acumulado y olor a humedad.
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Garantía escrita de 30 días: si tu equipo presenta goteo, mal olor o cualquier inconveniente derivado de la limpieza, volvemos a revisarlo sin costo adicional.
-              </li>
+            <div class="text-xs text-slate-500 mt-1">Tarifa cerrada todo incluido</div>
+            <ul class="mt-5 space-y-2.5 text-sm text-slate-700">
+              <li>✓ Unidad interior + exterior</li>
+              <li>✓ Bolsa protectora Cero Rastro</li>
+              <li>✓ Fotos antes y después</li>
+              <li>✓ Garantía escrita de 30 días</li>
             </ul>
           </div>
+          <button type="button" data-select-pack="1x" class="select-pack-btn mt-6 w-full py-3 rounded-xl border-2 border-navy text-navy hover:bg-navy hover:text-white font-display font-bold text-sm transition">
+            Elegir 1 equipo
+          </button>
         </div>
 
-        <div class="split-showcase split-showcase--reverse reveal">
-          <div class="showcase-copy">
-            <span class="section-eyebrow">Honestidad técnica</span>
-            <h3>Nunca te venderemos una “recarga de gas” que no necesitas</h3>
-            <p>
-              En sistemas bien sellados, el gas refrigerante no se gasta solo. Antes de sugerir cualquier recarga, verificamos presiones reales, temperatura de salida y posibles fugas con herramienta profesional.
-            </p>
-            <ul class="check-list">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Medición con manómetro y pinza amperimétrica frente a ti.
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Confirmación explícita si tu equipo está bien de gas y solo requiere limpieza.
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-                Si hay una fuga real, te cotizamos primero su reparación antes de recargar.
-              </li>
+        <!-- Pack 2x (Most Popular) -->
+        <div class="bg-navy text-white rounded-2xl p-6 border-2 border-ice shadow-xl relative flex flex-col justify-between">
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-ice text-navy-dark font-display font-extrabold text-[11px] uppercase tracking-wider px-3.5 py-1 rounded-full">
+            Más pedido
+          </div>
+          <div>
+            <div class="text-xs font-display font-bold uppercase tracking-wider text-ice-light">Hogar / Dúo</div>
+            <h3 class="font-display font-bold text-xl mt-1">Pack 2x Split</h3>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="font-display font-extrabold text-4xl">S/ 399</span>
+              <span class="text-xs text-ice-light font-semibold">S/ 199.50 c/u</span>
+            </div>
+            <div class="text-xs text-emerald-300 font-semibold mt-1">Ahorras S/ 39 frente a tarifa individual</div>
+            <ul class="mt-5 space-y-2.5 text-sm text-slate-200">
+              <li>✓ 2 equipos en la misma visita</li>
+              <li>✓ Ideal para sala + dormitorio o con un vecino</li>
+              <li>✓ Bolsa protectora y desinfección total</li>
+              <li>✓ Garantía escrita de 30 días</li>
             </ul>
           </div>
+          <button type="button" data-select-pack="2x" class="select-pack-btn mt-6 w-full py-3 rounded-xl bg-whatsapp hover:bg-whatsapp-hover text-white font-display font-bold text-sm transition">
+            Elegir Pack 2x
+          </button>
+        </div>
 
-          <div class="showcase-img-wrap">
-            <img
-              src="assets/revision-tecnica.jpg"
-              alt="Técnico verificando presión de gas con manómetro y consumo eléctrico con pinza amperimétrica en unidad exterior"
-              width="1200"
-              height="900"
-            />
+        <!-- Pack 3x -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-display font-bold uppercase tracking-wider text-ice">Mejor valor</div>
+            <h3 class="font-display font-bold text-xl text-navy mt-1">Pack 3x Split</h3>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="font-display font-extrabold text-4xl text-navy">S/ 549</span>
+              <span class="text-xs text-slate-500 font-semibold">S/ 183.00 c/u</span>
+            </div>
+            <div class="text-xs text-emerald-700 font-semibold mt-1">Ahorras S/ 108 frente a tarifa individual</div>
+            <ul class="mt-5 space-y-2.5 text-sm text-slate-700">
+              <li>✓ 3 equipos en casa u oficina</li>
+              <li>✓ Válido combinando vecinos del edificio</li>
+              <li>✓ Reporte fotográfico por equipo</li>
+              <li>✓ Garantía escrita de 30 días</li>
+            </ul>
+          </div>
+          <button type="button" data-select-pack="3x" class="select-pack-btn mt-6 w-full py-3 rounded-xl border-2 border-navy text-navy hover:bg-navy hover:text-white font-display font-bold text-sm transition">
+            Elegir Pack 3x
+          </button>
+        </div>
+      </div>
+
+      <!-- Extended Packs & Commercial Row -->
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="bg-white rounded-xl p-5 border border-slate-200 flex items-center justify-between gap-3">
+          <div>
+            <div class="font-display font-bold text-navy">Pack 4x Split</div>
+            <div class="text-xs text-slate-500">S/ 174.75 c/u · Ahorras S/ 177</div>
+          </div>
+          <div class="text-right">
+            <div class="font-display font-extrabold text-xl text-navy">S/ 699</div>
+            <button type="button" data-select-pack="4x" class="select-pack-btn text-xs font-bold text-ice hover:underline">Cotizar</button>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-slate-200 flex items-center justify-between gap-3">
+          <div>
+            <div class="font-display font-bold text-navy">Pack 5x Split</div>
+            <div class="text-xs text-slate-500">S/ 165.80 c/u · Ahorras S/ 266</div>
+          </div>
+          <div class="text-right">
+            <div class="font-display font-extrabold text-xl text-navy">S/ 829</div>
+            <button type="button" data-select-pack="5x" class="select-pack-btn text-xs font-bold text-ice hover:underline">Cotizar</button>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl p-5 border border-slate-200 flex items-center justify-between gap-3">
+          <div>
+            <div class="font-display font-bold text-navy">Cocina / Comercial</div>
+            <div class="text-xs text-slate-500">Grasa pesada · Servicio intensivo (~3 h)</div>
+          </div>
+          <div class="text-right">
+            <div class="font-display font-extrabold text-xl text-navy">S/ 350</div>
+            <button type="button" data-select-pack="comercial" class="select-pack-btn text-xs font-bold text-ice hover:underline">Cotizar</button>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- Process -->
-    <section class="section section--soft" id="proceso">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow">Simple y rápido</span>
-          <h2 class="section-title">Así agendamos tu visita</h2>
-          <p class="section-subtitle">
-            Sin trámites telefónicos ni pagos por adelantado.
+      <!-- Pack Vecinal Banner -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-ice/40 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="font-display font-bold text-navy text-base">💡 Tip de ahorro: Pack Vecinal en tu edificio</div>
+          <p class="text-sm text-slate-600">
+            ¿Solo tienes 1 aire acondicionado? Coordina con 1 o 2 vecinos de tu mismo edificio para el mismo día y todos acceden a la tarifa rebajada de Pack 2x (S/ 199.50 c/u) o Pack 3x (S/ 183 c/u).
           </p>
         </div>
-
-        <div class="steps-grid">
-          <div class="step-card reveal">
-            <span class="step-card__num">1</span>
-            <h3>Escríbenos por WhatsApp</h3>
-            <p>Indícanos tu distrito y cuántos equipos tienes. Te confirmamos disponibilidad y precio cerrado al instante.</p>
-          </div>
-
-          <div class="step-card reveal">
-            <span class="step-card__num">2</span>
-            <h3>Confirmamos técnico</h3>
-            <p>Antes de salir, te enviamos el nombre y foto del técnico asignado junto con la hora exacta de llegada.</p>
-          </div>
-
-          <div class="step-card reveal">
-            <span class="step-card__num">3</span>
-            <h3>Limpieza sin rastro</h3>
-            <p>Protegemos pared y piso con funda impermeable y realizamos el mantenimiento completo en 45 a 90 min.</p>
-          </div>
-
-          <div class="step-card reveal">
-            <span class="step-card__num">4</span>
-            <h3>Ficha y pago al finalizar</h3>
-            <p>Recibes tus fotos antes/después con mediciones y pagas recién cuando ves tu equipo enfriando perfecto.</p>
-          </div>
-        </div>
+        <a href="#cotizador" class="shrink-0 bg-navy hover:bg-navy-light text-white font-display font-bold text-xs sm:text-sm px-5 py-3 rounded-xl transition">
+          Calcular ahorro
+        </a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Coverage -->
-    <section class="section">
-      <div class="container">
-        <div class="coverage-box reveal">
-          <div>
-            <h2>Atendemos toda Lima Metropolitana</h2>
-            <p>
-              Llegamos a casas, departamentos, consultorios, tiendas y oficinas. Consulta disponibilidad para el mismo día o al día siguiente.
-            </p>
-            <a
-              href="https://wa.me/51939256872?text=Hola%20quiero%20consultar%20disponibilidad%20en%20mi%20distrito."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--wa"
-            >
-              Consultar mi distrito
+  <!-- Interactive Quote Calculator -->
+  <section id="cotizador" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="rounded-3xl bg-navy-dark text-white p-6 sm:p-10 shadow-2xl border border-white/10">
+        <div class="text-xs font-display font-bold tracking-[0.16em] uppercase text-ice-light">Cotizador instantáneo</div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl mt-2">Arma tu reserva en 10 segundos</h2>
+        <p class="text-slate-300 text-sm mt-1">Selecciona tu cantidad de equipos y tu distrito para enviarnos el mensaje listo por WhatsApp.</p>
+
+        <div class="mt-8 grid md:grid-cols-12 gap-8 items-start">
+          <!-- Controls -->
+          <div class="md:col-span-7 space-y-6">
+            <div>
+              <label class="block text-xs font-display font-bold uppercase tracking-wider text-slate-300 mb-3">1. ¿Cuántos equipos Split tienes?</label>
+              <div id="pack-buttons" class="grid grid-cols-3 gap-2.5">
+                <button type="button" data-pack="1x" class="pack-opt py-3 px-2 rounded-xl border text-center font-display font-bold text-sm transition border-white/20 bg-white/5 text-white hover:bg-white/10">1 Equipo</button>
+                <button type="button" data-pack="2x" class="pack-opt py-3 px-2 rounded-xl border text-center font-display font-bold text-sm transition border-ice bg-ice text-navy-dark">Pack 2x</button>
+                <button type="button" data-pack="3x" class="pack-opt py-3 px-2 rounded-xl border text-center font-display font-bold text-sm transition border-white/20 bg-white/5 text-white hover:bg-white/10">Pack 3x</button>
+                <button type="button" data-pack="4x" class="pack-opt py-3 px-2 rounded-xl border text-center font-display font-bold text-sm transition border-white/20 bg-white/5 text-white hover:bg-white/10">Pack 4x</button>
+                <button type="button" data-pack="5x" class="pack-opt py-3 px-2 rounded-xl border text-center font-display font-bold text-sm transition border-white/20 bg-white/5 text-white hover:bg-white/10">Pack 5x</button>
+                <button type="button" data-pack="comercial" class="pack-opt py-3 px-2 rounded-xl border text-center font-display font-bold text-xs sm:text-sm transition border-white/20 bg-white/5 text-white hover:bg-white/10">Comercial</button>
+              </div>
+            </div>
+
+            <div>
+              <label for="distrito-select" class="block text-xs font-display font-bold uppercase tracking-wider text-slate-300 mb-2">2. ¿En qué distrito estás?</label>
+              <select id="distrito-select" class="w-full rounded-xl bg-white/10 border border-white/20 text-white px-4 py-3 text-sm font-medium focus:outline-none focus:border-ice">
+                <option value="Miraflores" class="text-navy">Miraflores</option>
+                <option value="San Isidro" class="text-navy">San Isidro</option>
+                <option value="Santiago de Surco" class="text-navy" selected>Santiago de Surco</option>
+                <option value="San Borja" class="text-navy">San Borja</option>
+                <option value="La Molina" class="text-navy">La Molina</option>
+                <option value="Barranco" class="text-navy">Barranco</option>
+                <option value="Magdalena del Mar" class="text-navy">Magdalena del Mar</option>
+                <option value="San Miguel" class="text-navy">San Miguel</option>
+                <option value="Jesús María" class="text-navy">Jesús María</option>
+                <option value="Lince" class="text-navy">Lince</option>
+                <option value="Pueblo Libre" class="text-navy">Pueblo Libre</option>
+                <option value="Otro distrito de Lima" class="text-navy">Otro distrito de Lima / Callao</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Summary Card -->
+          <div class="md:col-span-5 bg-white text-navy rounded-2xl p-6 space-y-4">
+            <div class="flex items-center justify-between text-xs font-semibold text-slate-500">
+              <span id="quote-label">Pack 2x Split</span>
+              <span id="quote-unit" class="text-ice font-bold">S/ 199.50 c/u</span>
+            </div>
+            <div>
+              <div id="quote-total" class="font-display font-extrabold text-4xl text-navy">S/ 399</div>
+              <div id="quote-savings" class="text-xs font-bold text-emerald-700 mt-1">Ahorras S/ 39 vs. tarifa individual</div>
+            </div>
+            <div class="text-xs text-slate-600 border-t border-slate-200 pt-3 space-y-1">
+              <div>✓ Lavado interior + exterior con bolsa protectora</div>
+              <div>✓ Garantía 30 días · Pagas al terminar</div>
+            </div>
+
+            <a id="quote-wa-btn" href="https://wa.me/51939256872" target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-hover text-white font-display font-bold text-sm py-3.5 px-4 rounded-xl shadow-md transition">
+              Reservar por WhatsApp
             </a>
-          </div>
-          <div class="district-tags" aria-label="Distritos de atención">
-            <span class="district-tag">Miraflores</span>
-            <span class="district-tag">San Isidro</span>
-            <span class="district-tag">Surco</span>
-            <span class="district-tag">San Borja</span>
-            <span class="district-tag">La Molina</span>
-            <span class="district-tag">Surquillo</span>
-            <span class="district-tag">Jesús María</span>
-            <span class="district-tag">Magdalena</span>
-            <span class="district-tag">Pueblo Libre</span>
-            <span class="district-tag">San Miguel</span>
-            <span class="district-tag">Lince</span>
-            <span class="district-tag">Barranco</span>
-            <span class="district-tag">Chorrillos</span>
-            <span class="district-tag">Los Olivos</span>
-            <span class="district-tag">Otros distritos</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="section section--soft" id="preguntas">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow">Preguntas frecuentes</span>
-          <h2 class="section-title">Resolvemos tus dudas antes de agendar</h2>
-        </div>
-
-        <div class="faq-list">
-          <div class="faq-item is-open">
-            <button type="button" class="faq-question" aria-expanded="true">
-              <span>¿Van a mojar o ensuciar mi pared, cama o piso?</span>
-              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            <button id="copy-msg-btn" type="button"
+                    class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy font-semibold text-xs transition">
+              Copiar mensaje de cotización
             </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">
-                No. Usamos funda colectora impermeable conectada a manguera de desagüe para recoger toda el agua sucia y dejamos el área limpia y seca antes de retirarnos.
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <span>¿El precio de S/ 219 incluye la unidad externa?</span>
-              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">
-                Sí. Incluye tanto la unidad evaporadora (interna) como la unidad condensadora (externa) de fácil acceso, además de lavado profundo con hidrolavadora, desinfección, destape de drenaje, prueba de enfriamiento y reporte con fotos antes/después.
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <span>¿Cuánto demora el servicio?</span>
-              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">
-                Entre 45 y 90 minutos por equipo Split residencial, dependiendo del nivel de suciedad y acceso a la unidad exterior. El servicio Comercial / Cocina (~3 horas) requiere desengrase intensivo.
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <span>¿Qué marcas de aire acondicionado atienden?</span>
-              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">
-                Trabajamos con todas las marcas del mercado en Lima: LG (incluyendo Dual Inverter), Samsung, Midea, Carrier, York, Sole, Lennox, Daikin, Cold Point y más.
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <span>¿Cómo y cuándo realizo el pago?</span>
-              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">
-                No pedimos adelanto para mantenimientos. Pagas recién al terminar el servicio mediante Yape, Plin, transferencia bancaria o efectivo.
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <span>Garantía escrita de 30 días: ¿qué cubre?</span>
-              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">
-                Si dentro de los <strong>30 días calendario</strong> posteriores al mantenimiento tu equipo presenta goteo, mal olor o cualquier inconveniente derivado de la limpieza, volvemos a revisarlo <strong>sin costo adicional</strong>. Recibes tu comprobante de servicio y garantía directo por WhatsApp al finalizar.
-              </div>
+            <div id="copy-toast" class="hidden text-center text-xs font-semibold text-emerald-700">
+              Mensaje copiado. Pégalo en WhatsApp al 939 256 872.
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Final CTA -->
-    <section class="final-cta">
-      <div class="container reveal">
-        <h2>¿Listo para disfrutar tu ambiente fresco este verano?</h2>
-        <p>
-          Agenda hoy tu mantenimiento preventivo o pack de ahorro en menos de 1 minuto por WhatsApp.
-        </p>
-        <div class="final-cta__actions">
-          <a
-            href="https://wa.me/51939256872?text=Hola%20R%C3%8DO%20BRAVO%20SMART%20COLD%2C%20quiero%20agendar%20mantenimiento%20para%20este%20verano."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn--wa"
-            id="final-wa-btn"
-          >
-            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .12 5.36.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.49-8.42ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.87 9.87 0 0 1-1.51-5.25C2.2 6.49 6.62 2.08 12.07 2.08c2.63 0 5.1 1.03 6.96 2.89a9.78 9.78 0 0 1 2.88 6.97c0 5.45-4.42 9.86-9.84 9.86Zm5.41-7.39c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
-            </svg>
-            Escribir al 939 256 872
-          </a>
-          <a
-            href="https://www.facebook.com/profile.php?id=61559569114057"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn--outline"
-          >
-            Ver página de Facebook
-          </a>
+  <!-- FAQ Section -->
+  <section id="faq" class="py-16 sm:py-20 bg-ice-soft">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-8">
+      <div class="text-center">
+        <div class="text-xs font-display font-bold tracking-[0.16em] uppercase text-ice">Dudas comunes</div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-2">Preguntas frecuentes</h2>
+      </div>
+
+      <div class="space-y-3" id="faq-list">
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-navy">
+            <span>¿El lavado a presión ensucia mis paredes, cama o piso?</span>
+            <span class="faq-icon text-ice text-xl font-bold shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed">
+            No. Aplicamos nuestro Protocolo Cero Rastro: instalamos una bolsa protectora impermeable alrededor del equipo Split que canaliza el 100% del agua sucia directo hacia un balde sellado, dejando tu habitación tal como la encontramos.
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-navy">
+            <span>¿Por qué no incluyen recarga de gas en el mantenimiento?</span>
+            <span class="faq-icon text-ice text-xl font-bold shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed">
+            Porque un aire acondicionado sano NO consume gas refrigerante: funciona en circuito cerrado. Solo necesita recarga si tiene una fuga real. Preferimos ser transparentes y cobrarte únicamente el mantenimiento profundo que tu equipo sí necesita.
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-navy">
+            <span>¿Cuándo y cómo se realiza el pago?</span>
+            <span class="faq-icon text-ice text-xl font-bold shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed">
+            No pedimos adelantos. Pagas al terminar el servicio, después de ver tu aire funcionando y enfriando correctamente, mediante Yape, Plin o transferencia bancaria.
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-navy">
+            <span>¿Qué cubre la garantía escrita de 30 días?</span>
+            <span class="faq-icon text-ice text-xl font-bold shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed">
+            Cubre cualquier goteo interno, mal olor residual o detalle relacionado con el lavado y drenaje realizado durante el mantenimiento. Si surge cualquier inconveniente dentro de los 30 días calendario, regresamos sin costo adicional.
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-navy">
+            <span>¿Cuánto tiempo toma cada equipo y qué distritos atienden?</span>
+            <span class="faq-icon text-ice text-xl font-bold shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed">
+            Cada equipo Split residencial toma aproximadamente 1 hora (los servicios comerciales de cocina con grasa pesada toman cerca de 3 horas). Atendemos Lima Metropolitana y Callao por rutas diarias, priorizando Miraflores, San Isidro, Surco, San Borja, La Molina, Barranco, Magdalena y distritos aledaños.
+          </div>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
   <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer__grid">
+  <footer class="bg-navy-dark text-slate-300 border-t border-white/10 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <img src="assets/logo-riobravo.jpg" alt="Río Bravo Smart Cold" class="w-10 h-10 rounded-xl object-cover" />
         <div>
-          <p class="footer__brand">RÍO BRAVO SMART COLD</p>
-          <p>Mantenimiento, reparación e instalación de aire acondicionado en Lima, Perú.</p>
-          <p style="margin-top: 6px;">WhatsApp: <a href="https://wa.me/51939256872" target="_blank" rel="noopener noreferrer" style="color: #ffffff; font-weight: 600;">+51 939 256 872</a></p>
-        </div>
-        <div class="footer__links">
-          <a href="#precios">Precios</a>
-          <a href="#calculadora">Packs</a>
-          <a href="#proceso">Proceso</a>
-          <a href="#preguntas">Preguntas</a>
-          <a href="https://www.facebook.com/profile.php?id=61559569114057" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <div class="font-display font-extrabold text-white text-sm">RÍO BRAVO SMART COLD</div>
+          <div class="text-xs text-slate-400">Mantenimiento Split · Lima Metropolitana y Callao</div>
         </div>
       </div>
-      <div class="footer__bottom">
-        <span>© 2026 RÍO BRAVO SMART COLD · Lima, Perú</span>
-        <span>Precios en Soles (S/). Pagos con Yape, Plin, transferencia y efectivo.</span>
+
+      <div class="text-xs sm:text-sm space-y-1 sm:text-right">
+        <div>WhatsApp directo: <a href="https://wa.me/51939256872" target="_blank" rel="noopener noreferrer" class="text-ice-light font-bold hover:underline">+51 939 256 872</a></div>
+        <div class="text-xs text-slate-400">Garantía 30 días · Pagas al terminar (Yape / Plin / Transferencia)</div>
       </div>
     </div>
   </footer>
 
   <!-- Floating WhatsApp Button -->
-  <a
-    href="https://wa.me/51939256872?text=Hola%20R%C3%8DO%20BRAVO%20SMART%20COLD%2C%20quisiera%20cotizar%20un%20servicio%20de%20aire%20acondicionado."
-    target="_blank"
-    rel="noopener noreferrer"
-    class="wa-float"
-    aria-label="Escribir por WhatsApp a RÍO BRAVO SMART COLD"
-  >
-    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.48 0 .12 5.36.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.49-8.42ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.87 9.87 0 0 1-1.51-5.25C2.2 6.49 6.62 2.08 12.07 2.08c2.63 0 5.1 1.03 6.96 2.89a9.78 9.78 0 0 1 2.88 6.97c0 5.45-4.42 9.86-9.84 9.86Zm5.41-7.39c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
-    </svg>
-    <span class="wa-float__label">Cotizar ahora</span>
+  <a id="floating-wa" href="https://wa.me/51939256872?text=Hola%20R%C3%ADo%20Bravo%20Smart%20Cold%2C%20quisiera%20cotizar%20el%20mantenimiento%20de%20mi%20aire%20acondicionado." target="_blank" rel="noopener noreferrer"
+     class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 bg-whatsapp hover:bg-whatsapp-hover text-white font-display font-bold text-sm px-4 py-3 rounded-full shadow-2xl transition">
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.96.56 3.79 1.54 5.33L2 22l4.82-1.5A10 10 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2Zm5.84 14.12c-.25.7-1.45 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.73-.64-3.04-1.31-5.02-4.38-5.17-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.32-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.08.13.08.73-.17 1.43Z"/></svg>
+    <span class="hidden sm:inline">939 256 872</span>
   </a>
 
-  <script src="app.js"></script>
+  <script>
+    (function () {
+      const WA_NUMBER = '51939256872';
+
+      // 1. Mobile Menu
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          menuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach((lnk) => {
+          lnk.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 2. Interactive Before / After Slider + Tabs
+      const baSlider = document.getElementById('ba-slider');
+      const baBeforeWrap = document.getElementById('ba-before-wrap');
+      const baDivider = document.getElementById('ba-divider');
+      const baImgBefore = document.getElementById('ba-img-before');
+      const baImgAfter = document.getElementById('ba-img-after');
+      const baCaption = document.getElementById('ba-caption');
+      const tabFiltros = document.getElementById('tab-filtros');
+      const tabBandeja = document.getElementById('tab-bandeja');
+
+      const baData = {
+        filtros: {
+          before: 'assets/filtro-antes.jpg',
+          after: 'assets/filtro-despues.jpg',
+          caption: '<strong>Filtros Split:</strong> polvo acumulado tras meses de uso vs. filtro lavado y desinfectado listo para enfriar mejor y evitar alergias.'
+        },
+        bandeja: {
+          before: 'assets/bandeja-antes.jpg',
+          after: 'assets/bandeja-despues.jpg',
+          caption: '<strong>Bandeja de drenaje:</strong> moho y residuos que causan mal olor y goteos vs. bandeja lavada y desinfectada a fondo.'
+        }
+      };
+
+      function updateSlider(val) {
+        const pct = Math.max(5, Math.min(95, Number(val) || 50));
+        if (baBeforeWrap) baBeforeWrap.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+        if (baDivider) baDivider.style.left = `${pct}%`;
+      }
+
+      if (baSlider) {
+        baSlider.addEventListener('input', (e) => updateSlider(e.target.value));
+      }
+
+      function setBaTab(key) {
+        const item = baData[key];
+        if (!item) return;
+        if (baImgBefore) baImgBefore.src = item.before;
+        if (baImgAfter) baImgAfter.src = item.after;
+        if (baCaption) baCaption.innerHTML = item.caption;
+        if (baSlider) { baSlider.value = '50'; updateSlider(50); }
+        [tabFiltros, tabBandeja].forEach((btn) => {
+          if (!btn) return;
+          const active = (btn === tabFiltros && key === 'filtros') || (btn === tabBandeja && key === 'bandeja');
+          btn.classList.toggle('bg-ice', active);
+          btn.classList.toggle('text-navy-dark', active);
+          btn.classList.toggle('text-slate-200', !active);
+        });
+      }
+
+      if (tabFiltros) tabFiltros.addEventListener('click', () => setBaTab('filtros'));
+      if (tabBandeja) tabBandeja.addEventListener('click', () => setBaTab('bandeja'));
+
+      // 3. Interactive Pack & District Quote Calculator (Option B Verified Pricing)
+      const PACKS = {
+        '1x': { label: '1 Equipo Split', total: 219, unit: 'S/ 219 c/u', savings: 'Tarifa cerrada todo incluido' },
+        '2x': { label: 'Pack 2x Split', total: 399, unit: 'S/ 199.50 c/u', savings: 'Ahorras S/ 39 vs. tarifa individual' },
+        '3x': { label: 'Pack 3x Split', total: 549, unit: 'S/ 183.00 c/u', savings: 'Ahorras S/ 108 vs. tarifa individual' },
+        '4x': { label: 'Pack 4x Split', total: 699, unit: 'S/ 174.75 c/u', savings: 'Ahorras S/ 177 vs. tarifa individual' },
+        '5x': { label: 'Pack 5x Split', total: 829, unit: 'S/ 165.80 c/u', savings: 'Ahorras S/ 266 vs. tarifa individual' },
+        'comercial': { label: 'Comercial / Cocina (1 eq.)', total: 350, unit: 'Servicio intensivo (~3 h)', savings: 'Desengrase profundo + desinfección' }
+      };
+
+      let selectedPack = '2x';
+      const distritoSelect = document.getElementById('distrito-select');
+      const quoteLabel = document.getElementById('quote-label');
+      const quoteUnit = document.getElementById('quote-unit');
+      const quoteTotal = document.getElementById('quote-total');
+      const quoteSavings = document.getElementById('quote-savings');
+      const quoteWaBtn = document.getElementById('quote-wa-btn');
+      const copyBtn = document.getElementById('copy-msg-btn');
+      const copyToast = document.getElementById('copy-toast');
+
+      function buildMessage() {
+        const p = PACKS[selectedPack] || PACKS['2x'];
+        const dist = distritoSelect ? distritoSelect.value : 'Lima';
+        return `Hola Río Bravo Smart Cold, quiero agendar el mantenimiento ${p.label} (S/ ${p.total}) en ${dist}. ¿Qué horarios tienen disponibles?`;
+      }
+
+      function renderQuote() {
+        const p = PACKS[selectedPack] || PACKS['2x'];
+        if (quoteLabel) quoteLabel.textContent = p.label;
+        if (quoteUnit) quoteUnit.textContent = p.unit;
+        if (quoteTotal) quoteTotal.textContent = `S/ ${p.total}`;
+        if (quoteSavings) quoteSavings.textContent = p.savings;
+        if (quoteWaBtn) {
+          quoteWaBtn.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(buildMessage())}`;
+        }
+        document.querySelectorAll('.pack-opt').forEach((btn) => {
+          const active = btn.getAttribute('data-pack') === selectedPack;
+          btn.classList.toggle('border-ice', active);
+          btn.classList.toggle('bg-ice', active);
+          btn.classList.toggle('text-navy-dark', active);
+          btn.classList.toggle('border-white/20', !active);
+          btn.classList.toggle('bg-white/5', !active);
+          btn.classList.toggle('text-white', !active);
+        });
+      }
+
+      document.querySelectorAll('.pack-opt').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedPack = btn.getAttribute('data-pack');
+          renderQuote();
+        });
+      });
+
+      document.querySelectorAll('.select-pack-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedPack = btn.getAttribute('data-select-pack');
+          renderQuote();
+          const sec = document.getElementById('cotizador');
+          if (sec) sec.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      if (distritoSelect) {
+        distritoSelect.addEventListener('change', renderQuote);
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const msg = buildMessage();
+          const showOk = () => {
+            if (copyToast) {
+              copyToast.classList.remove('hidden');
+              setTimeout(() => copyToast.classList.add('hidden'), 3000);
+            }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(msg).then(showOk).catch(() => {
+              const ta = document.createElement('textarea');
+              ta.value = msg;
+              document.body.appendChild(ta);
+              ta.select();
+              document.execCommand('copy');
+              document.body.removeChild(ta);
+              showOk();
+            });
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = msg;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            showOk();
+          }
+        });
+      }
+
+      renderQuote();
+
+      // 4. FAQ Accordion
+      document.querySelectorAll('.faq-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.faq-item');
+          const content = item ? item.querySelector('.faq-content') : null;
+          const icon = btn.querySelector('.faq-icon');
+          if (!content) return;
+          const willOpen = content.classList.contains('hidden');
+          document.querySelectorAll('.faq-content').forEach((c) => c.classList.add('hidden'));
+          document.querySelectorAll('.faq-icon').forEach((ic) => (ic.textContent = '+'));
+          if (willOpen) {
+            content.classList.remove('hidden');
+            if (icon) icon.textContent = '−';
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
